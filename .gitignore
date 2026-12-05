@@ -1,0 +1,12 @@
+bin/
+obj/
+publish/
+.vs/
+*.user
+background/
+
+# build/run side effects: never publish these
+_stdout.txt
+_stderr.txt
+watchdog.cfg
+log.txt
